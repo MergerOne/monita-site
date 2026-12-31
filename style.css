@@ -257,3 +257,15 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .more { list-style: none; padding: 0; margin: 16px 0 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 40px; color: var(--ink-2); }
 .more b { color: var(--ink); font-weight: 600; }
 @media (max-width: 680px) { .more { grid-template-columns: 1fr; } .grid-main { grid-template-columns: 1fr; } }
+
+/* App Store badge (Apple's artwork, unmodified) and press page */
+.store-badge { display: inline-block; margin: 4px 8px 4px 0; border-radius: 9px; }
+.store-badge img { height: 54px; width: auto; }
+.press-shots, .doc .press-shots { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.press-shots img { border-radius: 14px; width: 100%; height: auto; }
+.doc .press-shots li { color: var(--ink-2); font-size: 0.9rem; display: grid; gap: 8px; align-content: start; }
+@media (max-width: 520px) { .press-shots, .doc .press-shots { grid-template-columns: repeat(2, 1fr); } }
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: 10px 22px; margin: 0; }
+.facts dt { font-weight: 600; color: var(--ink); }
+.facts dd { margin: 0; color: var(--ink-2); }
+@media (max-width: 520px) { .facts { grid-template-columns: 1fr; gap: 2px; } .facts dd { margin-bottom: 10px; } }
